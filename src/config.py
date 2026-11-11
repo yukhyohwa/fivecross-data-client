@@ -1,8 +1,11 @@
 import os
+from pathlib import Path
 from dotenv import load_dotenv
 from dataclasses import dataclass
 
-load_dotenv()
+# Always load the data client's own credentials, independent of caller cwd.
+CLIENT_ROOT = Path(__file__).resolve().parents[1]
+load_dotenv(CLIENT_ROOT / ".env")
 
 @dataclass
 class DBConfig:
