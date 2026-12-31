@@ -32,13 +32,14 @@ FCDC follows a three-layer architecture to decouple business logic, execution co
 
 ### 1. Initial Setup (Windows)
 
-Run the setup script to initialize the Python environment and install dependencies:
+Use the installed Windows Python 3.13 interpreter. Set up and activate the project environment:
 
 ```powershell
 .\scripts\setup_env.bat
+.\.venv\Scripts\Activate.ps1
 ```
 
-This script handles Virtualenv creation, pip dependency installation, and Playwright browser provisioning.
+The setup script creates `.venv`, installs dependencies and provisions Chromium for Playwright. The scheduled task launcher uses the same environment.
 
 ### 2. Command Usage
 

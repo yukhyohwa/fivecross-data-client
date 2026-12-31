@@ -2,7 +2,14 @@ playwright>=1.41.0
 pandas>=2.2.3
 python-dotenv==1.0.1
 rich==13.7.0
-openpyxl==3.1.2
-pyodps==0.11.5
-psycopg2-binary==2.9.9
+openpyxl==3.1.5
+pyodps==0.12.6
+psycopg2-binary==2.9.11
 greenlet>=3.1.1
+
+# Shared report and forecast dependencies
+PyYAML>=6.0
+matplotlib>=3.7
+python-pptx>=0.6.23
+zhconv>=1.4
+scipy>=1.12
